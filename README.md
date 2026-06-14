@@ -1,6 +1,6 @@
 calculator project
 
-simple calculator using python
+simple calculator built using python
 
 //Features
 -Addition
@@ -8,4 +8,9 @@ simple calculator using python
 -Multiplication
 -Division
 
+//Technologies Used
+-Python
+-Jupyter Notebook
+
+//Author
 Aruna Rathod  
